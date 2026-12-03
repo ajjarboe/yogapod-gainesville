@@ -16,7 +16,7 @@ export const culture = {
     },
     {
       title: "Philosophy + Science",
-      body: "Our philosophy is rooted in the science of flow state, where you achieve a heightened state of focus and attention. Achieve physical, mental, and spiritual fitness through our comprehensive yoga and strength training classes. Increase body awareness, elevate your personal growth, and decrease your stress levels.",
+      body: "Our philosophy is rooted in the science of flow state, where you achieve a heightened state of focus and attention. Achieve physical and mental fitness through our comprehensive yoga and strength training classes. Increase body awareness, elevate your personal growth, and decrease your stress levels.",
     },
     {
       title: "Locally Owned + Operated",
