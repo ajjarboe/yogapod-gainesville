@@ -2,6 +2,8 @@ import { offeringSchema } from "@/content/schema";
 
 /** The only file in this repo allowed to name Arketa. Everything books through here. */
 const ARKETA_CHECKOUT = "https://app.arketa.co/gnv/pricing/checkout/";
+/** Arketa's newer checkout link style (app.arketa.co/gnv/checkout/<id>). */
+const ARKETA_DIRECT_CHECKOUT = "https://app.arketa.co/gnv/checkout/";
 const ARKETA_SCHEDULE_IFRAME = "https://app.arketa.co/iframe/gnv/schedule";
 
 export const ARKETA_ORIGIN = "https://app.arketa.co";
@@ -90,8 +92,17 @@ export const workshopCheckoutIds = {
 
 export type WorkshopEventKey = keyof typeof workshopCheckoutIds;
 
+/**
+ * Workshops whose Arketa link uses the newer style (app.arketa.co/gnv/checkout/<id>).
+ * An id here wins over the one in workshopCheckoutIds.
+ */
+const workshopDirectCheckoutIds: Partial<Record<WorkshopEventKey, string>> = {
+  slowFlowRestore: "L7JgOdDKdkpRK1BJuDsO",
+};
+
 export function workshopHref(key: WorkshopEventKey) {
-  return `${ARKETA_CHECKOUT}${workshopCheckoutIds[key]}`;
+  const direct = workshopDirectCheckoutIds[key];
+  return direct ? `${ARKETA_DIRECT_CHECKOUT}${direct}` : `${ARKETA_CHECKOUT}${workshopCheckoutIds[key]}`;
 }
 
 export function checkoutHref(key: OfferingKey) {
