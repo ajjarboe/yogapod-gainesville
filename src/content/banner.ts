@@ -8,8 +8,8 @@ import { workshopHref } from "@/content/checkout";
  */
 export const banner = {
   label: "Upcoming workshops",
-  storageKey: "yp-workshops-dec-dismissed",
-  title: "**December workshops at the NW studio.** [See all workshops](/workshops/)",
+  storageKey: "yp-workshops-jan-dismissed",
+  title: "**Upcoming workshops at the NW studio.** [See all workshops](/workshops/)",
   buttons: [
     {
       label: "Yin & Nidra Staycation · Dec 12–13",
@@ -18,6 +18,10 @@ export const banner = {
     {
       label: "Slow Flow + Restore · Dec 20",
       href: workshopHref("slowFlowRestore"),
+    },
+    {
+      label: "Name Your Year · Jan 1",
+      href: workshopHref("nameYourYear"),
     },
   ],
   links: [

@@ -82,6 +82,19 @@ export const workshops = {
       ],
       cta: "Reserve your spot",
     },
+    {
+      event: "nameYourYear",
+      title: "Name Your Year",
+      when: ["New Year's Day, Friday, January 1, 2027 · 11 AM to 12:30 PM"],
+      teacher: "Kate Keskinen",
+      where: "Northwest studio",
+      price: "$20",
+      body: [
+        "Start 2027 with intention. This New Year's Day workshop opens with gentle movement, meditation and breathwork to settle the body and clear the mind. From there, guided journaling prompts help you reflect on the year behind you and choose one word or phrase to guide the year ahead. We'll share in a supportive circle and close with a meditation to anchor your intention. You'll leave with a name for your year and a clear sense of what it means to you.",
+        "No experience needed. Please bring a yoga mat, a journal, a pen and an open heart.",
+      ],
+      cta: "Reserve your spot",
+    },
   ] satisfies {
     event: WorkshopEventKey;
     title: string;

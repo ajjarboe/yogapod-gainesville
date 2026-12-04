@@ -87,6 +87,7 @@ export const comboKeys = ["infinity8x4", "infinity8x8", "infinityUnlimited", "in
 export const workshopCheckoutIds = {
   yinNidraStaycation: "d0xBeQMesfw1x8zU7JdC",
   slowFlowRestore: "bEimDdgQUmmPYQTUFpCK",
+  nameYourYear: "8l5dCxskVvzPdUmy8hyE",
 } as const;
 
 export type WorkshopEventKey = keyof typeof workshopCheckoutIds;
@@ -97,6 +98,7 @@ export type WorkshopEventKey = keyof typeof workshopCheckoutIds;
  */
 const workshopDirectCheckoutIds: Partial<Record<WorkshopEventKey, string>> = {
   slowFlowRestore: "L7JgOdDKdkpRK1BJuDsO",
+  nameYourYear: "8l5dCxskVvzPdUmy8hyE",
 };
 
 export function workshopHref(key: WorkshopEventKey) {
