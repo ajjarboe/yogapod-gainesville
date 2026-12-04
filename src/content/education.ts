@@ -53,20 +53,6 @@ export const workshops = {
   /** Newest last. Remove a workshop once it has happened. The booking link lives in checkout.ts. */
   list: [
     {
-      event: "holidayToolkit",
-      title: "Your Holiday Toolkit: Self Care Before the Season Starts",
-      when: ["Friday, November 20 · 6:30 to 8:30 PM"],
-      teacher: "Kate Keskinen",
-      where: "Northwest studio",
-      price: "$25",
-      body: [
-        "The holidays can bring joy and connection, along with loneliness, overwhelm, sadness or frustration. You already have more tools than you realize to move through it all with presence and care.",
-        "Together we'll build your personal toolkit: movement to energize you when you're sluggish and ground you when you're scattered, breathwork and meditation to calm your nervous system, somatic tools for when you feel activated, and simple ways to come back to your practice when you need it most.",
-        "Bring a journal, a pen, a yoga mat and an open mind. All levels welcome. Come as you are.",
-      ],
-      cta: "Reserve your spot",
-    },
-    {
       event: "yinNidraStaycation",
       title: "Yin & Nidra Staycation",
       when: ["Saturday, December 12 · 1:30 to 5:30 PM", "Sunday, December 13 · 1:30 to 4:30 PM"],
