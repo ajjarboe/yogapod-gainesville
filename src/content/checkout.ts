@@ -85,7 +85,6 @@ export const comboKeys = ["infinity8x4", "infinity8x8", "infinityUnlimited", "in
  * so the button goes to that option's checkout (the id at the end of its checkout link).
  */
 export const workshopCheckoutIds = {
-  holidayToolkit: "mGSLQmtT1KQaz8rxONLJ",
   yinNidraStaycation: "d0xBeQMesfw1x8zU7JdC",
   slowFlowRestore: "bEimDdgQUmmPYQTUFpCK",
 } as const;
