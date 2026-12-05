@@ -8,6 +8,7 @@ export const nav = [
     links: [
       { href: "/northwest-schedule/", label: "yoga pod Gainesville" },
       { href: site.apex.scheduleHref, label: "APEX Gainesville" },
+      { href: site.ritual.scheduleHref, label: "RITUAL Gainesville" },
     ],
   }),
   navGroupSchema.parse({
