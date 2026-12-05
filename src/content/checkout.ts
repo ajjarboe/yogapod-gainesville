@@ -115,7 +115,7 @@ export const checkoutWait = {
   lede: "Please stay on this page.",
 };
 
-/** The class calendar, filtered to one studio. */
+/** The class calendar, filtered to one studio. Includes RITUAL Open so all three brands show together. */
 const SERVICE_IDS = [
   "vU02SliqloIrpCrA33uR",
   "U26JaF1a7uzpn3S2KpFu",
@@ -138,6 +138,8 @@ const SERVICE_IDS = [
   "SmPUxk5jBrWeUlaI8UfV",
   "GEQ72spRxUwgzaVrhYQ7",
   "2FiH2eA9R7tz2pKw6LyE",
+  // RITUAL Open (Northwest only)
+  "0W4TxQEWxkqQpS0iuBSF",
 ].join(",");
 
 export const locationIds = {
