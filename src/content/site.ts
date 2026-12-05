@@ -14,6 +14,10 @@ export const site = {
     scheduleHref: "https://www.apexgainesville.com/schedule",
     label: "APEX | High Intensity Pilates",
   },
+  ritual: {
+    href: "https://ritualgainesville.com/",
+    scheduleHref: "https://ritualgainesville.com/schedule/",
+  },
   app: {
     name: "RAD App",
     blurb:
