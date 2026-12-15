@@ -31,6 +31,13 @@ function checkoutPath(href: string) {
   }
 }
 
+/** Arketa's checkout pages now refuse to load inside another site
+ *  (frame-ancestors 'none', seen Dec 15 2026), so the in-page window came up
+ *  blank or "app.arketa.co refused to connect". While this is false, every
+ *  join button is a plain link to Arketa's checkout page. Turn it back on only
+ *  if Arketa allows this site to frame checkout again. */
+const IN_PAGE_CHECKOUT = false;
+
 const SETTLE_MS = 4000;
 const COMBO_SETTLE_MS = 8000;
 const LOAD_FALLBACK_MS = 15000;
@@ -139,7 +146,7 @@ export function CheckoutPrefetch({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     const connection = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
-    if (connection?.saveData) return;
+    if (!IN_PAGE_CHECKOUT || connection?.saveData) return;
 
     let index = 0;
     let timer = 0;
@@ -203,7 +210,7 @@ export function CheckoutPrefetch({ children }: { children: ReactNode }) {
   const prefer = useCallback(
     (next: string) => {
       const path = checkoutPath(next);
-      if (!ALL_PATHS.has(path)) return;
+      if (!IN_PAGE_CHECKOUT || !ALL_PATHS.has(path)) return;
       startSrc(next, true);
     },
     [startSrc],
@@ -212,7 +219,7 @@ export function CheckoutPrefetch({ children }: { children: ReactNode }) {
   const tryOpen = useCallback(
     (next: string) => {
       const path = checkoutPath(next);
-      if (!ALL_PATHS.has(path)) return false;
+      if (!IN_PAGE_CHECKOUT || !ALL_PATHS.has(path)) return false;
       startSrc(next, true);
       setOpenPath(path);
       return true;
