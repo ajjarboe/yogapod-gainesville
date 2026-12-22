@@ -26,6 +26,20 @@ function Field({ field }: { field: FormField }) {
     );
   }
 
+  if (field.type === "checkbox") {
+    return (
+      <div className="rfield">
+        <label className="rcheck" htmlFor={field.id}>
+          <input id={field.id} type="checkbox" name={field.name} value="Yes" required={field.required} />
+          <span>
+            {field.label}
+            {required}
+          </span>
+        </label>
+      </div>
+    );
+  }
+
   if (field.type === "select") {
     return (
       <div className="rfield">
