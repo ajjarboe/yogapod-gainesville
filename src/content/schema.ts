@@ -68,7 +68,7 @@ export const formFieldSchema = z.object({
   name: z.string(),
   id: z.string(),
   label: z.string(),
-  type: z.enum(["text", "email", "tel", "date", "textarea", "radio", "select"]),
+  type: z.enum(["text", "email", "tel", "date", "textarea", "radio", "select", "checkbox"]),
   required: z.boolean().optional(),
   autocomplete: z.string().optional(),
   placeholder: z.string().optional(),
