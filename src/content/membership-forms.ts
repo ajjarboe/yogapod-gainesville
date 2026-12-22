@@ -132,8 +132,8 @@ export const freezeForm = membershipFormSchema.parse({
   lede: "We will miss you while you're away. Tell us the dates and we will hold your spot.",
   terms: [
     "**Monthly members:** there is a **$5 hold fee** for each month your account is frozen. Your regular membership dues start again when you return.",
-    "Monthly freezes run **from your specific bill date to your bill date**. For example, if you are billed on the 8th, your freeze starts on the 8th and ends on the 8th of a later month. We do not allow partial-month freezes.",
-    "For monthly members, we do not process freezes retroactively.",
+    "Monthly freezes run **from your specific bill date to your bill date**. For example, if you are billed on the 8th, your freeze starts on the 8th and ends on the 8th of a later month.",
+    "For monthly members, we do not allow partial-month freezes or process freezes retroactively.",
     "You cannot cancel during your freeze months.",
     `Want to come back early? Email [${leadershipEmail}](mailto:${leadershipEmail}) with your new return date.`,
     "**A special note for annual members:** you can pause for any length of time, starting today or on a future date. Freezes cannot be retroactive.",

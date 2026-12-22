@@ -183,7 +183,7 @@ export const faqSections = [
         question: "How do I freeze my membership?",
         answer: [
           "Monthly members pay a **$5 hold fee** for each month frozen. Your regular membership dues start again when you return.",
-          "Monthly freezes run from your specific bill date to your bill date. For example, if you are billed on the 8th, your freeze starts on the 8th and ends on the 8th of a later month. We do not allow partial-month freezes. For monthly members, we do not process freezes retroactively. You cannot cancel during your freeze months.",
+          "Monthly freezes run from your specific bill date to your bill date. For example, if you are billed on the 8th, your freeze starts on the 8th and ends on the 8th of a later month. For monthly members, we do not allow partial-month freezes or process freezes retroactively. You cannot cancel during your freeze months.",
           "Annual members can pause for any length of time, starting today or on a future date. Freezes cannot be retroactive.",
           `[Submit a freeze request](${freezeForm.path}) and a member of our team will confirm the dates with you.`,
         ],
