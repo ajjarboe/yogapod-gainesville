@@ -26,7 +26,7 @@ export const offerings = {
   }),
   annualUnlimited: offeringSchema.parse({
     id: "qo2BDgv2aHjpW20Bx2Dt",
-    price: 1699,
+    price: 1690,
     label: "Annual Unlimited",
   }),
   oneMonth: offeringSchema.parse({
@@ -41,25 +41,24 @@ export const offerings = {
   }),
   pack5: offeringSchema.parse({ id: "VEZ6ApPhDX17tyh5FrGh", price: 145, label: "5 Class Pack" }),
   pack10: offeringSchema.parse({ id: "dQgZWmDjsMVGWLYNlsBl", price: 270, label: "10 Class Pack" }),
-  pack20: offeringSchema.parse({ id: "0SNkZvowI5kUIuYZiFEU", price: 500, label: "20 Class Pack" }),
-  infinity8x4: offeringSchema.parse({
-    id: "PgvcyH0YglXcyAF9fp3P",
-    price: 229,
-    label: "Monthly Infinity — yoga pod 8 Class + APEX 4 Class",
-  }),
-  infinity8x8: offeringSchema.parse({
-    id: "rBFLfmOmjsiWHUZ2P9MI",
-    price: 259,
-    label: "Monthly Infinity — yoga pod 8 Class + APEX 8 Class",
-  }),
   infinityUnlimited: offeringSchema.parse({
-    id: "vNC7l8uPbTXTUt8kT0zY",
-    price: 319,
+    id: "V0t0JlEJzCmnZbKyclcR",
+    price: 259,
     label: "Monthly Infinity — yoga pod Unlimited + APEX Unlimited",
+  }),
+  foundingRitualYogaPod: offeringSchema.parse({
+    id: "biKoNTp8XOkJlJbhQWg8",
+    price: 189,
+    label: "Founding Infinity — RITUAL + yoga pod Unlimited",
+  }),
+  foundingRadPass: offeringSchema.parse({
+    id: "iGMv6Hk8rRMgRKym5xIW",
+    price: 289,
+    label: "Founding RAD PASS — APEX + RITUAL + yoga pod Unlimited",
   }),
   infinityAnnual: offeringSchema.parse({
     id: "xstmrMzhuTwLRyNIDF1t",
-    price: 3199,
+    price: 2590,
     label: "Annual Infinity — yoga pod Unlimited + APEX Unlimited",
   }),
 } as const;
@@ -78,15 +77,18 @@ export const warmupWaves: OfferingKey[][] = [
 ];
 
 /** Infinity checkouts take longer to settle, same as RITUAL's combo upgrades. */
-export const comboKeys = ["infinity8x4", "infinity8x8", "infinityUnlimited", "infinityAnnual"] as const;
+export const comboKeys = [
+  "infinityUnlimited",
+  "foundingRitualYogaPod",
+  "foundingRadPass",
+  "infinityAnnual",
+] as const;
 
 /**
  * Workshops and special events. Each one is sold in Arketa as its own pricing option,
  * so the button goes to that option's checkout (the id at the end of its checkout link).
  */
 export const workshopCheckoutIds = {
-  yinNidraStaycation: "d0xBeQMesfw1x8zU7JdC",
-  slowFlowRestore: "bEimDdgQUmmPYQTUFpCK",
   nameYourYear: "8l5dCxskVvzPdUmy8hyE",
 } as const;
 
@@ -97,7 +99,6 @@ export type WorkshopEventKey = keyof typeof workshopCheckoutIds;
  * An id here wins over the one in workshopCheckoutIds.
  */
 const workshopDirectCheckoutIds: Partial<Record<WorkshopEventKey, string>> = {
-  slowFlowRestore: "L7JgOdDKdkpRK1BJuDsO",
   nameYourYear: "8l5dCxskVvzPdUmy8hyE",
 };
 
