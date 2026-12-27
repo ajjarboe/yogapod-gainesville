@@ -56,14 +56,26 @@ export const pricingGroups: Group[] = [
   {
     id: "infinity",
     title: "Infinity Memberships",
-    note: [CANCELLATION],
+    note: [CANCELLATION, "Founding RITUAL rates: limited number available."],
     tiers: [
+      {
+        key: "foundingRadPass",
+        name: "Founding RAD PASS: APEX + RITUAL + yoga pod Unlimited",
+        term: "per month",
+        save: "Save $298/mo",
+      },
       {
         key: "infinityUnlimited",
         name: "yoga pod Unlimited + APEX Unlimited",
         term: "per month",
         save: "Save $139/mo",
         feature: true,
+      },
+      {
+        key: "foundingRitualYogaPod",
+        name: "Founding RITUAL + yoga pod Unlimited",
+        term: "per month",
+        save: "Save $169/mo",
       },
       {
         key: "infinityAnnual",

@@ -46,6 +46,16 @@ export const offerings = {
     price: 259,
     label: "Monthly Infinity — yoga pod Unlimited + APEX Unlimited",
   }),
+  foundingRitualYogaPod: offeringSchema.parse({
+    id: "biKoNTp8XOkJlJbhQWg8",
+    price: 189,
+    label: "Founding Infinity — RITUAL + yoga pod Unlimited",
+  }),
+  foundingRadPass: offeringSchema.parse({
+    id: "iGMv6Hk8rRMgRKym5xIW",
+    price: 289,
+    label: "Founding RAD PASS — APEX + RITUAL + yoga pod Unlimited",
+  }),
   infinityAnnual: offeringSchema.parse({
     id: "xstmrMzhuTwLRyNIDF1t",
     price: 2590,
@@ -67,7 +77,12 @@ export const warmupWaves: OfferingKey[][] = [
 ];
 
 /** Infinity checkouts take longer to settle, same as RITUAL's combo upgrades. */
-export const comboKeys = ["infinityUnlimited", "infinityAnnual"] as const;
+export const comboKeys = [
+  "infinityUnlimited",
+  "foundingRitualYogaPod",
+  "foundingRadPass",
+  "infinityAnnual",
+] as const;
 
 /**
  * Workshops and special events. Each one is sold in Arketa as its own pricing option,
