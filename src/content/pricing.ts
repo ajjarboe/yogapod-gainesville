@@ -58,13 +58,13 @@ export const pricingGroups: Group[] = [
     tiers: [
       {
         key: "foundingRitualYogaPod",
-        name: "RITUAL + yoga pod Unlimited",
+        name: "yoga pod + RITUAL Unlimited",
         term: "per month",
         save: "Save $169/mo",
       },
       {
         key: "infinityUnlimited",
-        name: "APEX + yoga pod Unlimited",
+        name: "yoga pod + APEX Unlimited",
         term: "per month",
         save: "Save $139/mo",
         feature: true,
@@ -100,7 +100,7 @@ export const pricingGroups: Group[] = [
       },
       {
         key: "infinityAnnual",
-        name: "APEX + yoga pod Unlimited",
+        name: "yoga pod + APEX Unlimited",
         term: "per year",
         save: "Save $518 vs monthly",
       },
