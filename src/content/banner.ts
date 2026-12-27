@@ -7,18 +7,10 @@ import { workshopHref } from "@/content/checkout";
  * Remove a workshop button once it has happened (and from the Workshops page in education.ts).
  */
 export const banner = {
-  label: "Upcoming workshops",
+  label: "Upcoming workshop",
   storageKey: "yp-workshops-jan-dismissed",
-  title: "**Upcoming workshops at the NW studio.** [See all workshops](/workshops/)",
+  title: "**Upcoming workshop at the NW studio.** [See all workshops](/workshops/)",
   buttons: [
-    {
-      label: "Yin & Nidra Staycation · Dec 12–13",
-      href: workshopHref("yinNidraStaycation"),
-    },
-    {
-      label: "Slow Flow + Restore · Dec 20",
-      href: workshopHref("slowFlowRestore"),
-    },
     {
       label: "Name Your Year · Jan 1",
       href: workshopHref("nameYourYear"),

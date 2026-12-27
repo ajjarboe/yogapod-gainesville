@@ -56,32 +56,20 @@ export const pricingGroups: Group[] = [
   {
     id: "infinity",
     title: "Infinity Memberships",
-    note: [CANCELLATION, "Class allotments don't roll over."],
+    note: [CANCELLATION],
     tiers: [
-      {
-        key: "infinity8x4",
-        name: "yoga pod 8 Class + APEX 4 Class",
-        term: "per month",
-        save: "Save $39/mo",
-      },
-      {
-        key: "infinity8x8",
-        name: "yoga pod 8 Class + APEX 8 Class",
-        term: "per month",
-        save: "Save $59/mo",
-      },
       {
         key: "infinityUnlimited",
         name: "yoga pod Unlimited + APEX Unlimited",
         term: "per month",
-        save: "Save $79/mo",
+        save: "Save $139/mo",
         feature: true,
       },
       {
         key: "infinityAnnual",
         name: "yoga pod Unlimited + APEX Unlimited",
         term: "per year",
-        save: "Save $629 vs monthly",
+        save: "Save $518 vs monthly",
       },
     ],
   },
@@ -93,7 +81,6 @@ export const pricingGroups: Group[] = [
       { key: "dropIn", name: "Drop In Class", term: "per class" },
       { key: "pack5", name: "5 Class Pack", term: "per pack" },
       { key: "pack10", name: "10 Class Pack", term: "per pack" },
-      { key: "pack20", name: "20 Class Pack", term: "per pack" },
     ],
   },
 ];
